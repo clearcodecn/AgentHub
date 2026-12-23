@@ -1,0 +1,21 @@
+<resources>
+    <color name="bg">#FFFFFF</color>
+    <color name="surface">#F3F7FF</color>
+    <color name="ink">#12203D</color>
+    <color name="muted">#506180</color>
+    <color name="accent">#245BE5</color>
+    <color name="mint">#E7F0FF</color>
+    <color name="on_accent">#FFFFFF</color>
+    <color name="amber">#A54703</color>
+    <color name="peach">#FFF3E6</color>
+    <color name="red">#C43232</color>
+    <color name="line">#E3ECFA</color>
+    <color name="pin">#EAF4FF</color>
+    <style name="AgentTheme" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:colorAccent">@color/accent</item>
+        <item name="android:windowBackground">@color/bg</item>
+    </style>
+</resources>

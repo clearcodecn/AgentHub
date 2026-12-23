@@ -1,0 +1,5 @@
+<resources>
+    <string name="query_template">%1$s\n服务或域名：\n时间范围：\n异常现象或 Trace ID：</string>
+    <string name="test_query_template">%1$s\n测试环境或目标 ID：\n服务或域名：\n时间范围：\n异常现象或 Trace ID：</string>
+    <string name="voice_progress">%1$s · %2$s</string>
+</resources>
